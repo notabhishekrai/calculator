@@ -13,17 +13,47 @@ body{
 
 .main{
     background-color: #F5F7FA;
-    padding: 20px;
+    padding: 30px;
     box-shadow: 4px 4px 30px #eee;
     border-radius: 4px;
-    width: 200px;
+    width: 300px;
     display: flex;
     flex-direction: column;
     gap: 16px;
 
     .screen{
         background-color: #E2ECF5;
-        padding: 16px;
+        padding: 30px;
         border-radius: 4px;
     }
+
+    .btn-container{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .btn-row{
+            display: flex;
+            gap: 16px;
+            .btn{
+                flex: 1;
+                padding: 8px;
+                border: none;
+                color: #1A1A1A;
+                background-color: #ffffff;
+
+           
+        }
+    }
 }
+}
+
+.func{
+    background-color: #D6E4FF !important;
+}
+
+#calc{
+        flex-grow: 3;
+        background-color: #3A7AFE;
+}
+
