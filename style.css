@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    background-color: #F5F7FA;
+    padding: 20px;
+    box-shadow: 4px 4px 30px #eee;
+    border-radius: 4px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .screen{
+        background-color: #E2ECF5;
+        padding: 16px;
+        border-radius: 4px;
+    }
+}
